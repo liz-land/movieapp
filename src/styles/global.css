@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.scroll-container::-webkit-scrollbar{
+    display: none;
+}
+
+.movie-list-swiper .swiper-slide{
+    transition: all 0.4s ease;
+    transform: scale(0.95);
+    opacity: 0.6;
+}
+
+.movie-list-swiper .swiper-slide-active{
+    transform: scale(1);
+    opacity: 1;
+}
