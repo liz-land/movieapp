@@ -12,7 +12,7 @@ export const getBoxOfficeMovies = async () => {
     const TMDB_API_KEY = '917b55a73ad998eb2c5003dd4f8e438f';
     const targetDt = getYesterdayDate();
 
-    const url = `http://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=${API_KEY}&targetDt=${targetDt}`;
+    const url = `https://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json?key=${API_KEY}&targetDt=${targetDt}`;
 
     try{
         const response = await fetch(url);
